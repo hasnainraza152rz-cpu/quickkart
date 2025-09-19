@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickKart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" alt="QuickKart Logo" class="logo">
+    <h1>QuickKart</h1>
+    <div id="auth-section">
+      <button id="login-btn">Login with Google</button>
+      <button id="logout-btn" style="display:none;">Logout</button>
+      <p id="user-info"></p>
+    </div>
+  </header>
+  <main>
+    <section id="products">
+      <h2>Featured Products</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="assets/product1.png" alt="Product 1">
+          <h3>Wireless Headphones</h3>
+          <p>$49.99</p>
+          <button onclick="addToCart('Wireless Headphones', 49.99)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="assets/product2.png" alt="Product 2">
+          <h3>Smart Watch</h3>
+          <p>$79.99</p>
+          <button onclick="addToCart('Smart Watch', 79.99)">Add to Cart</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="cart">
+      <h2>Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <p id="total">Total: $0</p>
+      <button onclick="checkout()">Checkout</button>
+    </section>
+  </main>
+  <footer>
+    <p>© 2025 QuickKart. All rights reserved.</p>
+  </footer>
+  <script src="app.js" type="module"></script>
+</body>
+</html>
